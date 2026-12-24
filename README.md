@@ -2,7 +2,7 @@
 Bu çalışmada, bir üniversitede istenmeyen e-postaları (spam) tespit etmek için kullanılan bir yapay zekâ sistemi incelenmiştir. Sistem 200 e-posta üzerinde değerlendirilmiştir.
 
 Sistemin Amacı
-
+--
 Sistemin amacı, gelen e-postalar arasından istenmeyen olanları tespit edip kullanıcıları gereksiz ve zararlı olabilecek iletilerden korumaktır. Bunu yaparken önemli e-postaların yanlışlıkla elenmemesi de gerekir.
 
 Sistemin Girdileri ve Çıktıları
