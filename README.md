@@ -14,9 +14,9 @@ E-postanın konusu
 E-posta metni
 Bağlantılar
 Ekler
---
+-
 Çıktılar
---
+-
 E-postanın "spam" veya "spam değil" olarak işaretlenmesi
 Spam skoru (e-postanın spam olma ihtimaline dair sistemin tahmini)
 --
