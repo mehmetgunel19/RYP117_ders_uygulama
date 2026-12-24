@@ -25,7 +25,7 @@ Sistemin Hatalı Kararları
 Gerçek durum	Sistemin kararı	Hata türü	Sayı
 Normal e-posta	Spam olarak işaretledi	Yanlış pozitif	16
 Gerçek spam	Spam olarak işaretlemedi	Yanlış negatif	10
---
+
 Yanlış pozitif: Önemli bir e-posta spam klasörüne düşebilir ve kullanıcı onu göremeyebilir.
 Yanlış negatif: Spam bir e-posta gelen kutusuna ulaşabilir ve kullanıcı zararlı bir bağlantıya tıklayabilir.
 
