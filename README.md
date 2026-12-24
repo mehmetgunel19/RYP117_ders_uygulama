@@ -1,4 +1,4 @@
-# RYP117 Quiz: Yapay Zekâ ile Spam E-posta Tespiti
+# RYP117 Ders Uygulama: Yapay Zekâ ile Spam E-posta Tespiti
 
 Bu çalışmada, bir üniversitede spam e-postaları tespit eden bir yapay zekâ sistemi 200 e-posta üzerinden incelenmiştir.
 
