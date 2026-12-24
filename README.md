@@ -24,6 +24,8 @@ Bu çalışmada, bir üniversitede spam e-postaları tespit eden bir yapay zekâ
 
 Yanlış pozitifte önemli bir e-posta gözden kaçabilir. Yanlış negatifte ise zararlı bir e-posta gelen kutusuna ulaşabilir. Sistem 200 e-postanın 26'sında (%13) hata yapmıştır.
 
+Normal bir e-posta acil ifadeler veya bağlantı içerdiğinde yanlışlıkla spam sayılabilir. Spam bir e-posta ise resmi bir duyuruya benzediğinde ya da yeni bir yöntem kullandığında gözden kaçabilir.
+
 ## Dosyalar
 - [Hesaplamalar](hesaplamalar.md)
 - [Karar kuralları](karar_kurallari.md)
